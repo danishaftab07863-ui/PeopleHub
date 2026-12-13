@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #202a3c;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --text: #202a3c;
+  --muted: #7b879a;
+  --border: #e5eaf2;
+  --field: #ffffff;
+  --accent: #465cdb;
+  --accent-soft: #eef1ff;
+  --shadow: 0 10px 30px rgba(33, 47, 79, .045);
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #111827;
+  --panel: #1b2535;
+  --text: #e8edf6;
+  --muted: #a0aec0;
+  --border: #344155;
+  --field: #121b29;
+  --accent: #8b9aff;
+  --accent-soft: #293552;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .12);
+}
+* { box-sizing: border-box; }
+html { min-width: 320px; background: var(--bg); }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); color: var(--text); }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+input, select { color: var(--text); }
+::selection { background: #dfe4ff; color: #202a3c; }
